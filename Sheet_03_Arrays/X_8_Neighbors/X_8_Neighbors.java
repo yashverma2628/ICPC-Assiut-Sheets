@@ -1,47 +1,58 @@
 /*
  * Problem: X. 8 Neighbors
- * Sheet: Sheet #3 (Arrays) — ICPC Assiut University Community
+ * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/X
  * Language: Java 21
  */
 import java.util.Scanner;
 
-public class q24 {
+public class q23 {
     public static void main(String[] args) {
         Scanner s = new Scanner(System.in);
         
         int n = s.nextInt();
         int m = s.nextInt();
         
-       int[] arr1 = new int[n];
-       int [] arr2 = new int[m];
-      
+        char[][] arr = new char[n][m];
+        
+        
+        for (int j = 0; j < n; j++) {
+            String row = s.next();
+            for (int i = 0; i < m; i++) {
+                arr[j][i] = row.charAt(i);
+            }
+        }
+        
+        int p = s.nextInt()-1;
+        int q = s.nextInt()-1;
 
-       for(int i=0;i<n;i++){
-        arr1[i]=s.nextInt();
-       }
-       for(int i=0;i<m;i++){
-        arr2[i]=s.nextInt();
-       }
-       int ptr=0;
-       int ptr2=0;
+        int yes = 1; 
+
+    
+        int startRow = Math.max(0, p - 1);
+        int endRow = Math.min(n - 1, p + 1);
+        int startCol = Math.max(0, q - 1);
+        int endCol = Math.min(m - 1, q + 1);
+
+        for (int j = startRow; j <= endRow; j++) {
+            for (int i = startCol; i <= endCol; i++) {
+                
+                if(j==p && i==q){continue;}
+                if (arr[j][i] == 'x') {
+                    yes=0;}
+                    else { yes=1; break;}
+                   
+                
+            }
+            if(yes==1){break;}
+        }
+        
        
-       
-
-       while (ptr<n && ptr2<m ){
-
-       if(arr1[ptr]==arr2[ptr2]){
-
-        ptr2++;
-       }
-
-       ptr++;
-
-       }
-
-       if(ptr2==m){System.out.println("YES");}
-       else{System.out.println("NO");}
-
+        if (yes == 0) {
+            System.out.println("yes");
+        } else {
+            System.out.println("no");
+        }
         
        
     }
