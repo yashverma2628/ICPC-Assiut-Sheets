@@ -1,11 +1,11 @@
 /*
  * Problem: O. Fibonacci
- * Sheet: Sheet #3 (Arrays) — ICPC Assiut University Community
+ * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/O
  * Language: Java 21
  */
 import java.util.Scanner;
-public class q15 {
+public class q25 {
 public static void main( String[] args){
 Scanner s = new Scanner (System.in);
 int i ;
