@@ -1,6 +1,6 @@
 /*
  * Problem: D. Positions in array
- * Sheet: Sheet #3 (Arrays) — ICPC Assiut University Community
+ * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/D
  * Language: Java 21
  */
