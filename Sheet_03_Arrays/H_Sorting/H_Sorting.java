@@ -1,6 +1,6 @@
 /*
  * Problem: H. Sorting
- * Sheet: Sheet #3 (Arrays) — ICPC Assiut University Community
+ * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/H
  * Language: Java 21
  */
