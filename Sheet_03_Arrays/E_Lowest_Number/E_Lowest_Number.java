@@ -1,6 +1,6 @@
 /*
  * Problem: E. Lowest Number
- * Sheet: Sheet #3 (Arrays) — ICPC Assiut University Community
+ * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/E
  * Language: Java 21
  */
